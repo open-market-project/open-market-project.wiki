@@ -1,4 +1,4 @@
-# Github-[Projects] 사용하기
+# Github - [Projects] 사용하기
 
 ## 1. [Projects] - [New project] 선택
 
@@ -100,7 +100,7 @@
 
 <img width="890" height="358" alt="4" src="https://github.com/user-attachments/assets/671d0c2f-d3a8-47b1-848a-cd1e4d8f2216" />
 
-## 2. 이슈 해결한 코드들 작성 후 git 명령어 단계에 따라 커밋 후 푸시시
+## 2. 이슈 해결한 코드들 작성 후 git 명령어 단계에 따라 커밋 후 푸시
 
 <img width="535" height="280" alt="5" src="https://github.com/user-attachments/assets/bd41792b-2d84-46d5-bcdf-b2b2b634b7bf" />
 <img width="872" height="555" alt="6" src="https://github.com/user-attachments/assets/1831a4b0-341a-4288-ab54-6f4caca3487c" />
